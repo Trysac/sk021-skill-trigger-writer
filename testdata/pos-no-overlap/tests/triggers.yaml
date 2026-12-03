@@ -1,0 +1,5 @@
+cases:
+  - phrase: "write release notes from the changelog"
+    expect: activate
+  - phrase: "debug my kubernetes ingress controller"
+    expect: activate

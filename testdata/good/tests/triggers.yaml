@@ -1,0 +1,16 @@
+# positives and hard negatives for the release-notes skill
+cases:
+  - phrase: "write release notes from the changelog"
+    expect: activate
+  - phrase: "summarize the changelog for the new version"
+    expect: activate
+  - phrase: "I need notes for version 2 readers"
+    expect: activate
+  - phrase: "group the changes and format the release notes"
+    expect: activate
+  - phrase: "translate this spanish paragraph to english"
+    expect: no
+  - phrase: "fix my failing unit test"
+    expect: no
+  - phrase: "draw a logo for my startup"
+    expect: no

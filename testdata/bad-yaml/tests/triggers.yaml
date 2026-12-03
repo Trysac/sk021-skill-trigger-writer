@@ -1,0 +1,4 @@
+cases:
+  - phrase: "write release notes
+    expect: activate
+  - expect: maybe
