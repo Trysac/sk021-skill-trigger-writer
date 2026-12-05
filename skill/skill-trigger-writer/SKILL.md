@@ -1,6 +1,8 @@
 ---
 name: skill-trigger-writer
 description: "Write and test skill descriptions that actually trigger: draft the frontmatter description, build positive and negative activation cases, and score them. Use when a skill is not invoked or before publishing."
+metadata:
+  version: "1.0.0"
 ---
 
 # Skill Trigger Writer
@@ -13,6 +15,14 @@ A skill only helps if the agent picks it. The pick is made from the `name` and `
 - "Write a description for this skill."
 - "Is this description too vague or too long?"
 - "Test whether these phrases would trigger my skill."
+
+## When NOT to use
+
+- Measuring whether a skill produces correct results once triggered: use skill-evals.
+- Two skills firing on the same request: use skill-overlap-detector to find the collision first.
+- Shortening the body of a long SKILL.md: use agent-docs-compressor; this skill works on the description.
+- Guaranteed activation: the checks score descriptions heuristically and never call a model.
+- Publishing one skill to several agents: use skill-portability for paths and frontmatter fields.
 
 ## Flow
 
