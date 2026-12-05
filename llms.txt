@@ -1,0 +1,17 @@
+# skill-trigger-writer
+
+> Write and test skill descriptions that trigger. `stw` checks a SKILL.md description against rules and scores positive and negative activation phrases by lexical overlap. Deterministic, offline, stdlib-only Go. Go module `github.com/Trysac/sk021-skill-trigger-writer`, MIT licensed, Go >= 1.22, standard library only.
+
+## Docs
+
+- [README](README.md): problem, install, usage example
+- [AGENTS](AGENTS.md): commands, folder map, conventions, limits
+- [Architecture](docs/ARCHITECTURE.md): packages and their roles
+- [Usage](docs/usage.md): commands, flags and exit codes
+- [Rules](docs/rules.md): rule catalogue
+
+## Optional
+
+- [Testing](docs/TESTING.md): how the tests are organised
+- [Stack](docs/STACK.md): tools used and discarded
+- [Changelog](CHANGELOG.md): release history
